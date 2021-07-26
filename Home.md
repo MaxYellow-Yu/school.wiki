@@ -43,68 +43,68 @@ After each go, a prop may be put in the blank squares randomly. You can move you
     <tbody>
         <tr>
             <td rowspan="2">Diamond Sword</td>
-            <td rowspan="2"><img src="../../../img/minecraft/diamond_sword.png"></td>
-            <td><img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png"></td>
+            <td rowspan="2"><img src="../tree/master/img/minecraft/diamond_sword.png"></td>
+            <td><img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png"></td>
         </tr>
         <tr>
-            <td><img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png"></td>
+            <td><img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png"></td>
         </tr>
         <tr>
             <td rowspan="2">Diamond Pickaxe</td>
-            <td rowspan="2"><img src="../../../img/minecraft/diamond_pickaxe.png"></td>
-            <td><img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png"></td>
+            <td rowspan="2"><img src="../tree/master/img/minecraft/diamond_pickaxe.png"></td>
+            <td><img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png"></td>
         </tr>
         <tr>
-            <td><img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png"></td>
+            <td><img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png"></td>
         </tr>
         <tr>
             <td rowspan="2">Gold Sword</td>
-            <td rowspan="2"><img src="../../../img/minecraft/gold_sword.png"></td>
-            <td><img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png"></td>
+            <td rowspan="2"><img src="../tree/master/img/minecraft/gold_sword.png"></td>
+            <td><img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png"></td>
         </tr>
         <tr>
-            <td><img src="../../../img/minecraft/log_oak_top.png"></td>
+            <td><img src="../tree/master/img/minecraft/log_oak_top.png"></td>
         </tr>
         <tr>
             <td rowspan="2">Gold Pickaxe</td>
-            <td rowspan="2"><img src="../../../img/minecraft/gold_pickaxe.png"></td>
-            <td><img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png"></td>
+            <td rowspan="2"><img src="../tree/master/img/minecraft/gold_pickaxe.png"></td>
+            <td><img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png"></td>
         </tr>
         <tr>
-            <td><img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png"></td>
+            <td><img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png"></td>
         </tr>
         <tr>
             <td rowspan="2">Iron Sword</td>
-            <td rowspan="2"><img src="../../../img/minecraft/iron_sword.png"></td>
-            <td><img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png"></td>
+            <td rowspan="2"><img src="../tree/master/img/minecraft/iron_sword.png"></td>
+            <td><img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png"></td>
         </tr>
         <tr>
             <td>---</td>
         </tr>
         <tr>
             <td rowspan="2">Iron Pickaxe</td>
-            <td rowspan="2"><img src="../../../img/minecraft/iron_pickaxe.png"></td>
-            <td><img style="width: 25px" src="../../../img/heart.png"></td>
+            <td rowspan="2"><img src="../tree/master/img/minecraft/iron_pickaxe.png"></td>
+            <td><img style="width: 25px" src="../tree/master/img/heart.png"></td>
         </tr>
         <tr>
-            <td><img src="../../../img/minecraft/log_oak_top.png"></td>
+            <td><img src="../tree/master/img/minecraft/log_oak_top.png"></td>
         </tr>
     </tbody>
 </table>
@@ -119,24 +119,24 @@ Without the weapons, nobody can hurt the walls. <i>The basic attack</i> to other
     <tbody>
         <tr>
             <td>Diamond Armor</td>
-            <td><img src="../../../img/minecraft/diamond_chestplate.png"></td>
-            <td><img style="width: 25px" src="../../../img/heart.png">
-                <img style="width: 25px" src="../../../img/heart.png"></td>
+            <td><img src="../tree/master/img/minecraft/diamond_chestplate.png"></td>
+            <td><img style="width: 25px" src="../tree/master/img/heart.png">
+                <img style="width: 25px" src="../tree/master/img/heart.png"></td>
         </tr>
         <tr>
             <td>Gold Armor</td>
-            <td><img src="../../../img/minecraft/gold_chestplate.png"></td>
-            <td><img style="width: 25px" src="../../../img/heart.png"></td>
+            <td><img src="../tree/master/img/minecraft/gold_chestplate.png"></td>
+            <td><img style="width: 25px" src="../tree/master/img/heart.png"></td>
         </tr>
         <tr>
             <td>Iron Armor</td>
-            <td><img src="../../../img/minecraft/iron_chestplate.png"></td>
-            <td><img style="width: 25px" src="../../../img/heart.png"></td>
+            <td><img src="../tree/master/img/minecraft/iron_chestplate.png"></td>
+            <td><img style="width: 25px" src="../tree/master/img/heart.png"></td>
         </tr>
     </tbody>
 </table>
 <i>The original attack</i> will be change by some skills. <i>The actual attack</i> is the attack minus the armor defence. In order to prevent the situation in which some pieces are unconquerable, the final attack will be the maximum of <i>the actual attack</i> and
-<img style="width: 25px" src="../../../img/heart.png">. 
+<img style="width: 25px" src="../tree/master/img/heart.png">. 
 
 #### Walls
 <table>
@@ -146,42 +146,42 @@ Without the weapons, nobody can hurt the walls. <i>The basic attack</i> to other
     <tbody>
         <tr>
             <td>Wooden Wall</td>
-            <td><img src="../../../img/minecraft/log_oak_top.png"></td>
-            <td><img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png"></td>
+            <td><img src="../tree/master/img/minecraft/log_oak_top.png"></td>
+            <td><img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png"></td>
             <td rowspan="2">Pieces which attack the walls will get
-                <img style="width: 25px" src="../../../img/heart.png">hurt. </td>
+                <img style="width: 25px" src="../tree/master/img/heart.png">hurt. </td>
         </tr>
         <tr>
             <td>Stone Wall</td>
-            <td><img src="../../../img/minecraft/stone_slab_side.png"></td>
-            <td><img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png"></td>
+            <td><img src="../tree/master/img/minecraft/stone_slab_side.png"></td>
+            <td><img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png"></td>
         </tr>
         <tr>
             <td>Wooden Door</td>
-            <td><img src="../../../img/minecraft/trapdoor.png"></td>
-            <td><img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png"></td>
+            <td><img src="../tree/master/img/minecraft/trapdoor.png"></td>
+            <td><img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png"></td>
             <td rowspan="2">Pieces which attack the doors will get
-                <img style="width: 25px" src="../../../img/heart.png">hurt. 
+                <img style="width: 25px" src="../tree/master/img/heart.png">hurt. 
                 The pieces of the player who placed the doors can go over them. </td>
         </tr>
         <tr>
             <td>Iron Door</td>
-            <td><img src="../../../img/minecraft/door_iron_upper.png"></td>
-            <td><img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png">
-                <img src="../../../img/minecraft/log_oak_top.png"></td>
+            <td><img src="../tree/master/img/minecraft/door_iron_upper.png"></td>
+            <td><img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png">
+                <img src="../tree/master/img/minecraft/log_oak_top.png"></td>
         </tr>
     </tbody>
 </table>
@@ -194,22 +194,22 @@ Without the weapons, nobody can hurt the walls. <i>The basic attack</i> to other
     <tbody>
         <tr>
             <td>Golden Apple</td>
-            <td><img src="../../../img/minecraft/apple_golden.png"></td>
-            <td>Add<img style="width: 25px" src="../../../img/heart.png">after using. </td>
+            <td><img src="../tree/master/img/minecraft/apple_golden.png"></td>
+            <td>Add<img style="width: 25px" src="../tree/master/img/heart.png">after using. </td>
         </tr>
         <tr>
             <td>Ice</td>
-            <td><img src="../../../img/minecraft/ice.png"></td>
+            <td><img src="../tree/master/img/minecraft/ice.png"></td>
             <td>Freeze pieces around you (at the time you use it) for 3 goes. </td>
         </tr>
         <tr>
             <td>TNT</td>
-            <td><img src="../../../img/minecraft/tnt_side.png"></td>
-            <td><img src="../../../img/tnt-instr.png" style="width: 300px; "></td>
+            <td><img src="../tree/master/img/minecraft/tnt_side.png"></td>
+            <td><img src="../tree/master/img/tnt-instr.png" style="width: 300px; "></td>
         </tr>
         <tr>
             <td>Ender Pearl</td>
-            <td><img src="../../../img/minecraft/ender_pearl.png"></td>
+            <td><img src="../tree/master/img/minecraft/ender_pearl.png"></td>
             <td>Will be shown in the next version. . . </td>
         </tr>
     </tbody>
