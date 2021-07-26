@@ -1,5 +1,3 @@
-
-# Chess
 ## Introduction
 This is a famous game in my class. It is a game for two people that is played on a chessboard. Each player has 8 pieces which can be moved according to fixed rules. There are different versions of it. It is first designed and programmed by [me](https://github.com/MaxYellow-Yu/). View it at [here](https://maxyellow-yu.github.io/school/app/chess/). 
 
